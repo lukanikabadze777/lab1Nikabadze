@@ -7,16 +7,14 @@
 public class Brand {
     private String name;
     /**
-     * Name of the motorcycle brand
-     */
+     * Name of the motorcycle brand */
     public Brand(String name) {
         this.name = name;
     }
 /**
  * Constructor that sets the brand name
  **
- @param name the name of the brand
- *      */
+ */
     public String getName() {
         return name;
     }
